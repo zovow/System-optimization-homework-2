@@ -1,0 +1,56 @@
+{
+  "started_local": "2026-11-19T15:01:01.418467+08:00",
+  "os": "Darwin",
+  "kernel": "25.6.0",
+  "hardware": {
+    "cpu": "Apple M2",
+    "ram_bytes": 17179869184,
+    "os_version": "26.6.2",
+    "logical_cpus": 8,
+    "machine": "arm64"
+  },
+  "python": "3.12.14",
+  "psycopg": "3.2.10",
+  "psycopg_implementation": "binary",
+  "client_libpq": 170005,
+  "pyarrow": "19.0.1",
+  "pg_version": "PostgreSQL 17.11 (Homebrew) on aarch64-apple-darwin25.6.0, compiled by Apple clang version 21.0.0 (clang-2100.3.34.2), 64-bit",
+  "pgbouncer_version": "PgBouncer 1.26.1\nlibevent 2.1.13-stable\nadns: evdns2\ntls: OpenSSL 4.1.0 23 Oct 2026",
+  "postgres_settings": {
+    "shared_buffers": "256MB",
+    "effective_cache_size": "4GB",
+    "work_mem": "4MB",
+    "max_connections": "64",
+    "max_parallel_workers": "8",
+    "max_parallel_workers_per_gather": "2",
+    "random_page_cost": "4",
+    "effective_io_concurrency": "0",
+    "password_encryption": "scram-sha-256",
+    "statement_timeout": "0",
+    "TimeZone": "America/New_York",
+    "server_encoding": "UTF8",
+    "track_io_timing": "off",
+    "jit": "on"
+  },
+  "pool_config": "[databases]\ntaxi = host=127.0.0.1 port=55743 dbname=taxi\n\n[pgbouncer]\nlisten_addr = 127.0.0.1\nlisten_port = 55744\nunix_socket_dir =\nauth_type = scram-sha-256\nauth_file = <temporary users file>\npool_mode = transaction\ndefault_pool_size = 12\nmax_client_conn = 100\nclient_tls_sslmode = disable\nserver_tls_sslmode = disable\nlog_connections = 0\nlog_disconnections = 0\n",
+  "client_config": {
+    "host": "127.0.0.1",
+    "dbname": "taxi",
+    "user": "taxi_reader",
+    "autocommit": true,
+    "connect_timeout": 5,
+    "sslmode": "disable",
+    "gssencmode": "disable",
+    "prepare_threshold": null
+  },
+  "reader_statement_timeout": "30s",
+  "seed": 20261119,
+  "blocks": 7,
+  "requests_per_trial": 384,
+  "concurrency": [
+    1,
+    12
+  ],
+  "warmup_requests_per_trial": 48,
+  "setup_wall_s": 12.713672124780715
+}

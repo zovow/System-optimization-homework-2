@@ -1,0 +1,24 @@
+{
+  "plan_result_sha256": {
+    "baseline": "2870635b02bdfd562124835911a381b6fb6b65c37c75d4ef631f9e004ee0d41e",
+    "index": "2870635b02bdfd562124835911a381b6fb6b65c37c75d4ef631f9e004ee0d41e"
+  },
+  "edge_cases": [
+    "hot_1h",
+    "hot_6h",
+    "hot_24h",
+    "regular_1h",
+    "regular_6h",
+    "regular_24h",
+    "cold_1h",
+    "cold_6h",
+    "cold_24h",
+    "empty",
+    "timestamp_tie"
+  ],
+  "tie_zone": 138,
+  "tie_timestamp": "2024-01-15 00:31:51",
+  "tie_rows": 3,
+  "matched_request_results_vs_baseline": 21504,
+  "result_digest_scope": "all columns and row order, indexed by request id"
+}
